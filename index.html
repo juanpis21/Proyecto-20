@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Temperature Converter</h1>
+            <p class="subtitle">Enter the temperature, select units and submit</p>
+        </div>
+
+        <div class="converter">
+            <div class="temperature-display" id="temperatureDisplay">0.00</div>
+            
+            <div class="input-row">
+                <select id="fromUnit">
+                    <option value="" disabled selected>From Unit</option>
+                    <option value="fahrenheit">Fahrenheit</option>
+                    <option value="celsius">Celsius</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+                
+                <select id="toUnit">
+                    <option value="" disabled selected>To Unit</option>
+                    <option value="fahrenheit">Fahrenheit</option>
+                    <option value="celsius">Celsius</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+                
+                <button id="convertBtn" class="convert-btn" disabled>Convert</button>
+            </div>
+            
+            <div class="units-info">
+                <span>Fahrenheit</span>
+                <span>Celsius</span>
+                <span>Kelvin</span>
+                <p class="note">Keep it disabled unless all 3 fields are filled</p>
+            </div>
+            
+            <div class="result hidden" id="result"></div>
+            
+            <input type="number" id="temperatureInput" class="temp-input" placeholder="Enter temperature" step="0.1">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
